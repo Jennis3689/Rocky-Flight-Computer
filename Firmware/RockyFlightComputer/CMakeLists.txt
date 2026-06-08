@@ -50,13 +50,14 @@ target_link_libraries(RockyFlightComputer
 
 # Add the standard include files to the build
 target_include_directories(RockyFlightComputer PRIVATE
-        ${CMAKE_CURRENT_LIST_DIR}
+        ${CMAKE_CURRENT_LIST_DIR}/build/include
 )
 
 # Add any user requested libraries
 target_link_libraries(RockyFlightComputer 
         hardware_spi
         )
+
 
 
 
